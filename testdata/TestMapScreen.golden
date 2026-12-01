@@ -1,0 +1,39 @@
+ reclaim                                                                                                   231 GB free of 995 GB  ███████████████▍····
+✓ 3.0 GB low risk to remove  ·  20.8 GB more worth a look
+
+            ⢀⣀⣀⣀⣶⣀⣀⡀              
+        ⢀⣤⣶⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣶⣤⡀          
+      ⢠⣶⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣶⡄        
+     ⣴⣿⣿⣿⣿⡿⠟⠉      ⠉⠻⢿⣿⣿⣿⣿⣦       ❯ ■ Package manager caches    12.5 GB   1.3%
+    ⣼⣿⣿⣿⣿⠏            ⠹⣿⣿⣿⣿⣧        ■ Dev tools                  8.6 GB   0.9%
+   ⢰⣿⣿⣿⣿⠃              ⠘⣿⣿⣿⣿⡆       ■ Build output & caches      5.2 GB   0.5%
+   ⢸⣿⣿⣿⣿    77% used    ⣿⣿⣿⣿⡇       ■ Big files & apps           2.0 GB   0.2%
+   ⢸⣿⣿⣿⣿  231 GB free   ⣿⣿⣿⣿⡇       ■ Git worktrees              1.5 GB   0.2%
+   ⠸⣿⣿⣿⣿⡄              ⢠⣿⣿⣿⣿⠇       ■ Everything else            734 GB  73.8%
+    ⢻⣿⣿⣿⣿⣆            ⣰⣿⣿⣿⣿⡟        ■ Free                       231 GB  23.2%
+     ⠻⣿⣿⣿⣿⣷⣦⣀      ⣀⣴⣾⣿⣿⣿⣿⠟       
+      ⠘⠿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠿⠃        
+        ⠈⠛⠿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠿⠛⠁          
+            ⠈⠉⠉⠉⠉⠉⠉⠁              
+
+  Package manager caches  ·  12.5 GB, biggest first
+   Yarn global store                                                                                                               Bun install cac… 
+   11.0 GB                                                                                                                         1.5 GB           
+                                                                                                                                                    
+                                                                                                                                                    
+                                                                                                                                                    
+                                                                                                                                                    
+                                                                                                                                                    
+                                                                                                                                                    
+                                                                                                                                                    
+                                                                                                                                                    
+                                                                                                                                                    
+                                                                                                                                                    
+                                                                                                                                                    
+                                                                                                                                                    
+                                                                                                                                                    
+                                                                                                                                                    
+                                                                                                                                                    
+                                                                                                                                                    
+                                                                                                                                                    
+                                                                                       ↑↓ pick a category   enter show in the list   tab list   q quit

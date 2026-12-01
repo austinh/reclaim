@@ -1,0 +1,34 @@
+ reclaim                                                                                                   231 GB free of 995 GB  ███████████████▍····
+✓ 3.0 GB low risk to remove  ·  20.8 GB more worth a look
+
+       ⢀⣀⣀⣆⣀⡀         ❯ ■ Package manager caches    12.5 GB   1.3%
+     ⣤⣾⣿⠿⠿⠿⠿⣿⣷⣤         ■ Dev tools                  8.6 GB   0.9%
+   ⢀⣾⣿⠏⠁    ⠈⠹⣿⣷⡀       ■ Build output & caches      5.2 GB   0.5%
+   ⢸⣿⡇  77%   ⢸⣿⡇       ■ Big files & apps           2.0 GB   0.2%
+   ⢸⣿⡇  used  ⢸⣿⡇       ■ Git worktrees              1.5 GB   0.2%
+   ⠈⢿⣿⣆⡀    ⢀⣰⣿⡿⠁       ■ Everything else            734 GB  73.8%
+     ⠛⢿⣿⣶⣶⣶⣶⣿⡿⠛         ■ Free                       231 GB  23.2%
+       ⠈⠉⠉⠉⠉⠁         
+
+Git worktrees                                                                                                                                  1.5 GB 
+  ○ feature/old-experiment                                            ~/code/webapp-old-experiment                            1.5 GB  idle 41d        
+
+Package manager caches                                                                                                                        12.5 GB 
+  ● Bun install cache                                                 ~/.bun/install/cache                                    1.5 GB  idle 2mo        
+❯ ○ Yarn global store                                                 ~/.yarn/berry/store                                    11.0 GB  frees 5.0 GB    
+
+Build output & caches                                                                                                                          5.2 GB 
+  ○ node_modules                                                      webapp · git active 2h ago                              5.2 GB  frees 200 MB    
+
+Dev tools                                                                                                                                      8.6 GB 
+  ○ iOS 18.1 simulator runtime                                        build 22B81                                             8.6 GB                  
+
+Git branches                                                                                                                                          
+  ● 12 merged branches                                                webapp                                                       —                  
+
+Big files & apps                                                                                                                               2.0 GB 
+──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+Yarn global store                                                                                                                         needs a look
+Yarn's store for nmMode: hardlinks-global. node_modules files hardlink into it.
+goes to the Trash · frees 5.0 GB of 11.0 GB · 5.0 GB shared with node_modules · last used just now · back in ≥7m of downloads
+2 selected · 1.5 GB                                                                            space select   enter review   tab map   ? keys   q quit

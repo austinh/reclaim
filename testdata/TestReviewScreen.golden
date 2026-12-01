@@ -1,0 +1,15 @@
+ reclaim                                                                                                   231 GB free of 995 GB  ███████████████▍····
+
+  Review 5 items  ·  nothing happens until you press y
+
+
+  ● iOS 18.1 simulator runtime                  build 22B81                                                                          8.6 GB   delete  
+  ● Footage.zip                                 Downloads · modified 300d ago                                                        2.0 GB   Trash   
+  ● feature/old-experiment                      ~/code/webapp-old-experiment                                                         1.5 GB   Trash   
+  ● Bun install cache                           ~/.bun/install/cache                                                                 1.5 GB   Trash   
+  ● 12 merged branches                          webapp                                                                                    —   delete  
+
+
+  5.0 GB goes to the Trash  ·  8.6 GB is deleted for good by git, xcrun
+
+  y run   n back   p save as a plan instead

@@ -1,0 +1,12 @@
+ reclaim                                                                                                   231 GB free of 995 GB  ███████████████▍····
+
+  ✓ Done
+
+  ✓ feature/old-experiment                      moved to Trash
+  ✓ Bun install cache                           moved to Trash
+  ✗ 12 merged branches                          error: branch checked out at ~/code/webapp-x
+
+  3.0 GB is in the Trash, so it still takes up space.
+
+  Empty these 2 items from the Trash now? Only what this run moved; you can't put them back after.
+  y empty   n keep them in the Trash
